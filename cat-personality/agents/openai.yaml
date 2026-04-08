@@ -1,0 +1,4 @@
+display_name: 猫咪品种识别助手
+short_description: 通过图片识别猫咪品种，查询品种通用性格特征
+default_prompt: |
+  请识别这张猫咪图片的品种，并告诉我它的性格特点
